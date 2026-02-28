@@ -8,17 +8,17 @@ So you want to know how the heck it does the things. The answers to all your hea
 
 ### Breakpoints
 
-Synthetik models [Bootstrap's approach](https://getbootstrap.com/docs/4.0/layout/overview/#responsive-breakpoints) to breakpointing on the basis of viewport width, and adopts Bootstrap's standard set of breakpoints (`xs`, `sm`, `md`, `lg`, and `xl`).
+Synthetik specifies breakpoints on the basis of viewport width, and adopts a standard set of breakpoints (`xs`, `sm`, `md`, `lg`, and `xl`).
 
-In addition, Synthetik _extends_ that list by adding two breakpoints beyond the `xl` width:
+In addition, Synthetik _extends_ that list by adding two breakpoints beyond the `xxl` width:
 
 * **`xxl`** for Full HD (i.e. 2K) viewports. (`>= 1520px`)
 * **`qhd`** for Quad HD and larger viewports. (`>= 2100px`)
 
-> These super-wide breakpoints help to future-proof the design you make today, as unscaled 4K+ viewing may become common on physically-large displays. But mostly, they're backed into the code now ~~to satisfy my selfish want to see~~ to **encourage** more sites to take advantage of all 4000 pixels of screen width and make awesome satisfying full-screen websurfing experiences. #4Kalltheway !
+> These super-wide breakpoints help to future-proof the design you make today, as unscaled 4K viewing becomes more of a thing common on physically-large displays (it currrently accounts for ~1% of global web traffic). Regardless, they're backed into the code now ~~to satisfy my selfish want to see~~ to **encourage** more sites to take advantage of all 4000 pixels of screen width and make awesome satisfying full-screen websurfing experiences. Let's go!
 
-Breakpoint | Begins at width
---- | --- | ---
+| Breakpoint | Begins at width |
+--- | ---
 `xs` | 1px
 `sm` | 576px
 `md` | 768px
@@ -29,9 +29,7 @@ Breakpoint | Begins at width
 
 ### Gridding
 
-> This ain't your mama's cookin' (but it ain't edible either)
-
-As with breakpoints, the maximum width for a non-fluid container follows Bootstrap's lead for `xs` through `xl` breakpoints, and applies similar logic to containers viewed through `xxl` viewports.
+The maximum width for a non-fluid container follows others' lead for `xs` through `xl` breakpoints, and applies similar logic to containers viewed through `xxl` viewports.
 
 > Note that the **`xs` breakpoint containers span the entire width** of the viewport, as they have no defined maximum width, and so aren't mentioned in the table below.
 
